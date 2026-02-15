@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            div {background-color: silver; /*background declaration*/}
+            strong {font-size: 24pt; /*text declaration*/}
+            p, ul {background-color: green; /*background declaration*/font-size: 24pt; /*text declaration*/}
+            #cool {background-color: silver; /*background declaration*/}
+            .shiny {background-color: silver; /*background declaration*/}
+            a:hover {background-color: silver; /*background declaration*/}
+            ul a {color: orange}
+        </style>
+    </head>
+    <body>
+        <ol>
+            <li>This is text without our CSS rules</li>
+        </ol>
+        <div>
+            <strong>This is strong text with our CSS rules</strong>
+        </div>
+        <p>Exercise 2 asks us to make our paragraphs look like this...</p>
+        <ul>
+            <li>Alongside our unordered lists!</li>
+        </ul>
+        <p id="cool">Even though this is a paragraph, the "cool" id makes the bg silver</p>
+        <ul class="shiny">
+            <li>Likewise even though this is an unordered list, the "shiny" class makes it silver too</li>
+        </ul>
+        <a href="#cool">Hovering over this link changes the background colour</a>
+        <ul>
+            <li><a href="#cool">You can even give separate css formats to combinations of tags</a></li>
+        </ul>
+    </body>
+</html>

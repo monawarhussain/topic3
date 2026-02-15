@@ -1,0 +1,12 @@
+body {background-color: antiquewhite; font-family: sans-serif; text-align:left; margin-left: 20%; margin-right: 20%;}
+ul {list-style-type: none; margin: 0; padding: 0;}
+a {font-weight:900; color: cadetblue;}
+header, footer {background-color:darkgray; color: white; padding: 10pt;} 
+header {font-size: 20pt;}
+nav {background-color: aliceblue; padding: 10pt;}
+h2 {font-size: 18pt; text-decoration: underline;}
+nav a {font-size: 16pt;}
+section {background-color: white; padding: 10pt;}
+article {padding: 5pt;}
+figcaption {font-style: italic; color:powderblue;}
+footer {padding: 10pt;}
